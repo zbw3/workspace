@@ -1,0 +1,764 @@
+{
+  "systemCode": "scs-cpp",
+  "menus": [
+    {
+      "code": "100000",
+      "name": "工作台",
+      "nameTraditional": "",
+      "path": "/workbench",
+      "icon": "",
+      "sort": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "code": "150000",
+      "name": "需求管理",
+      "nameTraditional": "",
+      "path": "/demand",
+      "icon": "",
+      "sort": 3,
+      "hidden": false,
+      "children": [
+        {
+          "code": "151900",
+          "name": "集采任务",
+          "path": "/demand/task",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "151000",
+          "name": "需求申请单",
+          "path": "/demand/index",
+          "sort": 2,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "151400",
+          "name": "灯具需求申请单",
+          "path": "/demand/light",
+          "sort": 6,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "151600",
+          "name": "需求变更单",
+          "path": "/demand/change",
+          "sort": 8,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "160000",
+      "name": "招投标管理",
+      "path": "/bid",
+      "sort": 4,
+      "hidden": false,
+      "children": [
+        {
+          "code": "161000",
+          "name": "招标单",
+          "path": "/bid/call",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "161300",
+          "name": "定标单",
+          "path": "/bid/fix",
+          "sort": 4,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "161600",
+          "name": "定标变更单",
+          "path": "/bid/fixChangeList",
+          "sort": 7,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "170000",
+      "name": "采购管理",
+      "path": "/pur",
+      "sort": 5,
+      "hidden": false,
+      "children": [
+        {
+          "code": "171000",
+          "name": "采购单",
+          "path": "/pur/index",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "171200",
+          "name": "出货单",
+          "path": "/pur/deliver",
+          "sort": 3,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "171400",
+          "name": "物流费用管理",
+          "path": "/pur/logistics",
+          "sort": 6,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "110000",
+      "name": "工程管理",
+      "path": "/engineering",
+      "sort": 6,
+      "hidden": false,
+      "children": [
+        {
+          "code": "111000",
+          "name": "项目列表",
+          "path": "/engineering/project/index",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "111200",
+          "name": "变更申请单",
+          "path": "/engineering/change/index",
+          "sort": 3,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "111400",
+          "name": "投诉整改",
+          "path": "/engineering/reform/index",
+          "sort": 5,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "180000",
+      "name": "财务管理",
+      "path": "/finance",
+      "sort": 7,
+      "hidden": false,
+      "children": [
+        {
+          "code": "181000",
+          "name": "应付单",
+          "path": "/finance/pay",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181200",
+          "name": "对账单",
+          "path": "/finance/bill",
+          "sort": 3,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181400",
+          "name": "付款申请单",
+          "path": "/finance/payApply",
+          "sort": 5,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181600",
+          "name": "费用预算项映射表",
+          "path": "/finance/costBudget",
+          "sort": 7,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181700",
+          "name": "供应商余额表",
+          "path": "/finance/payBalance",
+          "sort": 8,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181800",
+          "name": "预付款核销记录",
+          "path": "/finance/prePayLog",
+          "sort": 9,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "182100",
+          "name": "预付款核销一览表",
+          "path": "/finance/prePayLogNew",
+          "sort": 10,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "181900",
+          "name": "供应商罚款单",
+          "path": "/finance/fine",
+          "sort": 11,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "130000",
+      "name": "供应商门户",
+      "path": "/supplier",
+      "sort": 8,
+      "hidden": false,
+      "children": [
+        {
+          "code": "131000",
+          "name": "工作台",
+          "path": "/supplier/workbench",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "131100",
+          "name": "项目列表",
+          "path": "/supplier/project/index",
+          "sort": 2,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "131300",
+          "name": "变更单申请",
+          "path": "/supplier/change/index",
+          "sort": 4,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "131500",
+          "name": "招投标管理",
+          "path": "/supplier/bid",
+          "sort": 6,
+          "hidden": false,
+          "children": [
+            {
+              "code": "131510",
+              "name": "招标单",
+              "path": "/supplier/bid/call",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "131512",
+              "name": "投标单",
+              "path": "/supplier/bid/send",
+              "sort": 3,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "131600",
+          "name": "采购管理",
+          "path": "/supplier/pur",
+          "sort": 7,
+          "hidden": false,
+          "children": [
+            {
+              "code": "131610",
+              "name": "采购单",
+              "path": "/supplier/pur/index",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "131612",
+              "name": "出货单",
+              "path": "/supplier/pur/deliver",
+              "sort": 3,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "131614",
+              "name": "物流费用管理",
+              "path": "/supplier/pur/logistics",
+              "sort": 5,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "131617",
+              "name": "出货单明细报表",
+              "path": "/report/deliverStat/",
+              "sort": 8,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "131700",
+          "name": "财务管理",
+          "path": "/supplier/finance",
+          "sort": 8,
+          "hidden": false,
+          "children": [
+            {
+              "code": "131710",
+              "name": "应付单",
+              "path": "/supplier/finance/pay",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "131712",
+              "name": "对账单",
+              "path": "/supplier/finance/bill",
+              "sort": 3,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "131800",
+          "name": "电路图设计列表",
+          "path": "/supplier/electric/index",
+          "sort": 9,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "190000",
+      "name": "报表管理",
+      "path": "",
+      "sort": 9,
+      "hidden": false,
+      "children": [
+        {
+          "code": "191000",
+          "name": "出货单明细报表",
+          "path": "/report/deliverStat",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191200",
+          "name": "定标单统计报表",
+          "path": "/report/fixBidStat",
+          "sort": 2,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191300",
+          "name": "反采图纸统计表",
+          "path": "/report/drawUnUseStat",
+          "sort": 3,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191400",
+          "name": "施工费用预决算明细表",
+          "path": "/report/budgetStat",
+          "sort": 4,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191500",
+          "name": "施工进度报表",
+          "path": "/report/progressStat",
+          "sort": 5,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191600",
+          "name": "装修申请报表",
+          "path": "/report/trimStat",
+          "sort": 6,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191700",
+          "name": "供应商投标能力统计表",
+          "path": "/report/supplierBidAbilityStat",
+          "sort": 7,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "191800",
+          "name": "无效投标统计表(品牌维度)",
+          "path": "/report/invalidBidForBrandStat",
+          "sort": 8,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "192000",
+          "name": "无效投标统计表(供应商维度)",
+          "path": "/report/invalidBidForSupplierStat",
+          "sort": 9,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "192100",
+          "name": "供应商投标明细表",
+          "path": "/report/supplierBidDetailStat",
+          "sort": 10,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "192200",
+          "name": "供应商合同台账",
+          "path": "/report/supplierContractRecord",
+          "sort": 11,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "140000",
+      "name": "基础资料",
+      "path": "/base",
+      "sort": 11,
+      "hidden": false,
+      "children": [
+        {
+          "code": "141000",
+          "name": "组织管理",
+          "path": "/base/organ",
+          "sort": 1,
+          "hidden": false,
+          "children": [
+            {
+              "code": "141010",
+              "name": "标准行政架构",
+              "path": "/base/organ/index",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141011",
+              "name": "地区管理",
+              "path": "/base/organ/area",
+              "sort": 2,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141012",
+              "name": "管理城市",
+              "path": "/base/organ/citym",
+              "sort": 3,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141013",
+              "name": "经营城市",
+              "path": "/base/organ/cityb",
+              "sort": 4,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141014",
+              "name": "货管单位",
+              "path": "/base/organ/goodsm",
+              "sort": 5,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141015",
+              "name": "店铺管理",
+              "path": "/base/organ/shop",
+              "sort": 6,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141017",
+              "name": "供应商资料",
+              "path": "/base/organ/supplier",
+              "sort": 8,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141019",
+              "name": "运营组织架构",
+              "path": "/base/organ/operate",
+              "sort": 10,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141020",
+              "name": "行政架构分区关系",
+              "path": "/base/organ/zoneRelation",
+              "sort": 11,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "141100",
+          "name": "品牌管理",
+          "path": "/base/brand",
+          "sort": 2,
+          "hidden": false,
+          "children": [
+            {
+              "code": "141110",
+              "name": "品牌管理",
+              "path": "/base/brand/index",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141111",
+              "name": "形象资料设置",
+              "path": "/base/brand/image",
+              "sort": 2,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141113",
+              "name": "新增形象资料",
+              "path": "/base/brand/imageAdd",
+              "sort": 4,
+              "hidden": true,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "141200",
+          "name": "结算管理",
+          "path": "/base/settle",
+          "sort": 3,
+          "hidden": false,
+          "children": [
+            {
+              "code": "141210",
+              "name": "结算公司",
+              "path": "/base/settle/index",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141212",
+              "name": "结算公司(财务)",
+              "path": "/base/settle/finance",
+              "sort": 3,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141214",
+              "name": "业务单元",
+              "path": "/base/settle/nc",
+              "sort": 5,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "141300",
+          "name": "物料管理",
+          "path": "/base/material",
+          "sort": 4,
+          "hidden": false,
+          "children": [
+            {
+              "code": "141310",
+              "name": "物料分类",
+              "path": "/base/material/type",
+              "sort": 1,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141311",
+              "name": "物料资料",
+              "path": "/base/material/index",
+              "sort": 2,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141313",
+              "name": "采购价格表",
+              "path": "/base/material/purPrice",
+              "sort": 4,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141315",
+              "name": "施工项目设置",
+              "path": "/base/material/execut",
+              "sort": 6,
+              "hidden": false,
+              "children": []
+            },
+            {
+              "code": "141317",
+              "name": "品牌用料模板",
+              "path": "/base/material/brandTemplet",
+              "sort": 8,
+              "hidden": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "code": "141400",
+          "name": "模板管理",
+          "path": "/base/moduleTemplet",
+          "sort": 5,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "141500",
+          "name": "字典管理",
+          "path": "/base/dict",
+          "sort": 6,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "code": "120000",
+      "name": "系统设置",
+      "path": "/system",
+      "sort": 12,
+      "hidden": false,
+      "children": [
+        {
+          "code": "121000",
+          "name": "经办人维护",
+          "path": "/system/user",
+          "sort": 1,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121100",
+          "name": "业务支持设置",
+          "path": "/system/businessSet",
+          "sort": 2,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121200",
+          "name": "消息设置",
+          "path": "/system/msg",
+          "sort": 3,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121300",
+          "name": "角色业务权限配置",
+          "path": "/system/roleBusiness",
+          "sort": 4,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121400",
+          "name": "API接口日志",
+          "path": "/system/apiLog",
+          "sort": 5,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121500",
+          "name": "KFK消息日志",
+          "path": "/system/kfkLog",
+          "sort": 6,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121600",
+          "name": "系统消息日志",
+          "path": "/system/msgLog",
+          "sort": 7,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121700",
+          "name": "品牌消息配置",
+          "path": "/system/brandInfoSet",
+          "sort": 8,
+          "hidden": false,
+          "children": []
+        },
+        {
+          "code": "121800",
+          "name": "IM消息规则",
+          "path": "/system/imInfoRule",
+          "sort": 9,
+          "hidden": false,
+          "children": []
+        }
+      ]
+    }
+          ]
+        }
+      
+    
+  

@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1200" width="2400" height="1200" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="55%" style="stop-color:#eaf7f1"/>
+      <stop offset="100%" style="stop-color:#c6edd9"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#52c98a"/>
+      <stop offset="100%" style="stop-color:#2aaa68"/>
+    </linearGradient>
+    <linearGradient id="humanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f2fbf6"/>
+    </linearGradient>
+    <marker id="arrowG" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52c98a"/>
+    </marker>
+    <marker id="arrowGr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b8d8c8"/>
+    </marker>
+    <marker id="arrowDn" markerWidth="10" markerHeight="10" refX="3" refY="8" orient="auto">
+      <path d="M0,0 L6,0 L3,9 z" fill="#52c98a"/>
+    </marker>
+    <filter id="cardShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#52c98a" flood-opacity="0.15"/>
+    </filter>
+    <filter id="softShadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="2400" height="1200" fill="url(#bgGrad)"/>
+  <circle cx="2200" cy="150" r="280" fill="#52c98a" opacity="0.04"/>
+  <circle cx="2320" cy="300" r="160" fill="#2aaa68" opacity="0.05"/>
+  <circle cx="120" cy="1100" r="200" fill="#52c98a" opacity="0.04"/>
+
+  <!-- Header -->
+  <rect x="80" y="52" width="8" height="56" rx="4" fill="#52c98a"/>
+  <text x="106" y="86" font-size="36" font-weight="bold" fill="#1a3d2b">手工功能测试流程</text>
+  <text x="106" y="118" font-size="18" fill="#6aaa88">基于实际测试流程 · AI Playwright Toolkit 介入节点标注</text>
+
+  <!-- Section 1 label -->
+  <text x="80" y="170" font-size="15" fill="#a0c8b0" font-weight="bold" letter-spacing="3">测试流程总览</text>
+  <line x1="80" y1="180" x2="2320" y2="180" stroke="#d0ead8" stroke-width="1.5"/>
+
+  <!-- ====== 8 STEPS  y=198, height=116 (human) / 130 (AI) ====== -->
+  <!-- 8 steps, width=258, gap=16, start=80 -->
+  <!-- x: 80, 354, 628, 902, 1176, 1450, 1724, 1998 -->
+
+  <!-- S1 需求分析 (human) -->
+  <rect x="80" y="205" width="258" height="110" rx="14" fill="url(#humanGrad)" stroke="#cce8d8" stroke-width="2" filter="url(#softShadow)"/>
+  <text x="209" y="240" text-anchor="middle" font-size="28">📌</text>
+  <text x="209" y="272" text-anchor="middle" font-size="17" font-weight="bold" fill="#2a5a3a">需求分析</text>
+  <text x="209" y="296" text-anchor="middle" font-size="13" fill="#80a898">拆解功能需求</text>
+  <line x1="338" y1="260" x2="354" y2="260" stroke="#b8d8c8" stroke-width="2.5" marker-end="url(#arrowGr)"/>
+
+  <!-- S2 需求评审 (human) -->
+  <rect x="354" y="205" width="258" height="110" rx="14" fill="url(#humanGrad)" stroke="#cce8d8" stroke-width="2" filter="url(#softShadow)"/>
+  <text x="483" y="240" text-anchor="middle" font-size="28">🔎</text>
+  <text x="483" y="272" text-anchor="middle" font-size="17" font-weight="bold" fill="#2a5a3a">需求评审</text>
+  <text x="483" y="296" text-anchor="middle" font-size="13" fill="#80a898">确认范围与优先级</text>
+  <line x1="612" y1="260" x2="628" y2="260" stroke="#b8d8c8" stroke-width="2.5" marker-end="url(#arrowGr)"/>
+
+  <!-- S3 测试要点整理 ★AI -->
+  <rect x="628" y="196" width="258" height="128" rx="14" fill="url(#aiGrad)" stroke="none" filter="url(#cardShadow)"/>
+  <text x="757" y="230" text-anchor="middle" font-size="28">📋</text>
+  <text x="757" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">测试要点整理</text>
+  <text x="757" y="284" text-anchor="middle" font-size="13" fill="#d0f2e4">梳理功能点 / 边界</text>
+  <rect x="693" y="300" width="128" height="18" rx="9" fill="rgba(255,255,255,0.25)"/>
+  <text x="757" y="313" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">AI 参与</text>
+  <line x1="886" y1="260" x2="902" y2="260" stroke="#52c98a" stroke-width="2.5" marker-end="url(#arrowG)"/>
+
+  <!-- S4 测试用例设计 ★AI -->
+  <rect x="902" y="196" width="258" height="128" rx="14" fill="url(#aiGrad)" stroke="none" filter="url(#cardShadow)"/>
+  <text x="1031" y="230" text-anchor="middle" font-size="28">✍️</text>
+  <text x="1031" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">测试用例设计</text>
+  <text x="1031" y="284" text-anchor="middle" font-size="13" fill="#d0f2e4">场景 / 步骤 / 预期</text>
+  <rect x="967" y="300" width="128" height="18" rx="9" fill="rgba(255,255,255,0.25)"/>
+  <text x="1031" y="313" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">AI 参与</text>
+  <line x1="1160" y1="260" x2="1176" y2="260" stroke="#52c98a" stroke-width="2.5" marker-end="url(#arrowG)"/>
+
+  <!-- S5 测试执行 ★AI -->
+  <rect x="1176" y="196" width="258" height="128" rx="14" fill="url(#aiGrad)" stroke="none" filter="url(#cardShadow)"/>
+  <text x="1305" y="230" text-anchor="middle" font-size="28">▶️</text>
+  <text x="1305" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">测试执行</text>
+  <text x="1305" y="284" text-anchor="middle" font-size="13" fill="#d0f2e4">执行用例 / 记录结果</text>
+  <rect x="1241" y="300" width="128" height="18" rx="9" fill="rgba(255,255,255,0.25)"/>
+  <text x="1305" y="313" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">AI 参与</text>
+  <line x1="1434" y1="260" x2="1450" y2="260" stroke="#b8d8c8" stroke-width="2.5" marker-end="url(#arrowGr)"/>
+
+  <!-- S6 缺陷跟踪 (human) -->
+  <rect x="1450" y="205" width="258" height="110" rx="14" fill="url(#humanGrad)" stroke="#cce8d8" stroke-width="2" filter="url(#softShadow)"/>
+  <text x="1579" y="240" text-anchor="middle" font-size="28">🐛</text>
+  <text x="1579" y="272" text-anchor="middle" font-size="17" font-weight="bold" fill="#2a5a3a">缺陷跟踪</text>
+  <text x="1579" y="296" text-anchor="middle" font-size="13" fill="#80a898">记录 / 提交 / 跟进</text>
+  <line x1="1708" y1="260" x2="1724" y2="260" stroke="#b8d8c8" stroke-width="2.5" marker-end="url(#arrowGr)"/>
+
+  <!-- S7 回归验证 ★AI -->
+  <rect x="1724" y="196" width="258" height="128" rx="14" fill="url(#aiGrad)" stroke="none" filter="url(#cardShadow)"/>
+  <text x="1853" y="230" text-anchor="middle" font-size="28">🔄</text>
+  <text x="1853" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">回归验证</text>
+  <text x="1853" y="284" text-anchor="middle" font-size="13" fill="#d0f2e4">修复后全量回归</text>
+  <rect x="1789" y="300" width="128" height="18" rx="9" fill="rgba(255,255,255,0.25)"/>
+  <text x="1853" y="313" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">AI 参与</text>
+  <line x1="1982" y1="260" x2="1998" y2="260" stroke="#b8d8c8" stroke-width="2.5" marker-end="url(#arrowGr)"/>
+
+  <!-- S8 测试总结 (human) -->
+  <rect x="1998" y="205" width="320" height="110" rx="14" fill="url(#humanGrad)" stroke="#cce8d8" stroke-width="2" filter="url(#softShadow)"/>
+  <text x="2158" y="240" text-anchor="middle" font-size="28">📊</text>
+  <text x="2158" y="272" text-anchor="middle" font-size="17" font-weight="bold" fill="#2a5a3a">测试总结</text>
+  <text x="2158" y="296" text-anchor="middle" font-size="13" fill="#80a898">报告 / 质量评估</text>
+
+  <!-- ====== AI DETAIL SECTION  y=380 (step bottom max = 324, gap=56) ====== -->
+  <text x="80" y="374" font-size="15" fill="#a0c8b0" font-weight="bold" letter-spacing="3">AI 介入详情</text>
+  <line x1="80" y1="384" x2="2320" y2="384" stroke="#d0ead8" stroke-width="1.5"/>
+
+  <!-- Connectors from step bottom (324) to card top (404) -->
+  <line x1="757" y1="324" x2="757" y2="400" stroke="#52c98a" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowDn)"/>
+  <line x1="1031" y1="324" x2="1031" y2="400" stroke="#52c98a" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowDn)"/>
+  <line x1="1305" y1="324" x2="1305" y2="400" stroke="#52c98a" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowDn)"/>
+  <line x1="1853" y1="324" x2="1853" y2="400" stroke="#52c98a" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowDn)"/>
+
+  <!-- AI Cards y=404 height=200 -->
+  <!-- Card: 测试要点整理 -->
+  <rect x="600" y="404" width="312" height="210" rx="16" fill="#fff" stroke="#b8e4cc" stroke-width="2" filter="url(#softShadow)"/>
+  <rect x="600" y="404" width="312" height="48" rx="16" fill="#52c98a"/>
+  <rect x="600" y="434" width="312" height="18" fill="#52c98a"/>
+  <text x="756" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">/bltest-analyze-page</text>
+  <text x="620" y="474" font-size="14" fill="#2a5a3a">• 读取页面源码或 DOM 结构</text>
+  <text x="620" y="498" font-size="14" fill="#2a5a3a">• 自动整理可测试功能点清单</text>
+  <text x="620" y="522" font-size="14" fill="#2a5a3a">• 识别动态元素 / 边界条件</text>
+  <text x="620" y="552" font-size="13" fill="#52c98a" font-weight="bold">↑ 要点不遗漏，覆盖更全面</text>
+  <text x="620" y="573" font-size="13" fill="#52c98a" font-weight="bold">↑ 节省人工梳理时间</text>
+
+  <!-- Card: 测试用例设计 -->
+  <rect x="930" y="404" width="312" height="210" rx="16" fill="#fff" stroke="#b8e4cc" stroke-width="2" filter="url(#softShadow)"/>
+  <rect x="930" y="404" width="312" height="48" rx="16" fill="#52c98a"/>
+  <rect x="930" y="434" width="312" height="18" fill="#52c98a"/>
+  <text x="1086" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">/bltest-gen-tests</text>
+  <text x="950" y="474" font-size="14" fill="#2a5a3a">• 基于分析报告生成测试脚本</text>
+  <text x="950" y="498" font-size="14" fill="#2a5a3a">• 自动生成 Page Object 封装</text>
+  <text x="950" y="522" font-size="14" fill="#2a5a3a">• 覆盖正常 / 异常 / 边界场景</text>
+  <text x="950" y="552" font-size="13" fill="#52c98a" font-weight="bold">↑ 用例设计效率提升 80%</text>
+  <text x="950" y="573" font-size="13" fill="#52c98a" font-weight="bold">↑ 规范统一，减少低质用例</text>
+
+  <!-- Card: 测试执行 -->
+  <rect x="1260" y="404" width="312" height="210" rx="16" fill="#fff" stroke="#b8e4cc" stroke-width="2" filter="url(#softShadow)"/>
+  <rect x="1260" y="404" width="312" height="48" rx="16" fill="#52c98a"/>
+  <rect x="1260" y="434" width="312" height="18" fill="#52c98a"/>
+  <text x="1416" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">npx playwright test</text>
+  <text x="1280" y="474" font-size="14" fill="#2a5a3a">• 自动化执行替代手工点击</text>
+  <text x="1280" y="498" font-size="14" fill="#2a5a3a">• 失败自动截图 + 录像留证</text>
+  <text x="1280" y="522" font-size="14" fill="#2a5a3a">• /bltest-fix-locator 快速修复</text>
+  <text x="1280" y="552" font-size="13" fill="#52c98a" font-weight="bold">↑ 执行效率提升 10 倍以上</text>
+  <text x="1280" y="573" font-size="13" fill="#52c98a" font-weight="bold">↑ 结果客观，可完整追溯</text>
+
+  <!-- Card: 回归验证 -->
+  <rect x="1720" y="404" width="312" height="210" rx="16" fill="#fff" stroke="#b8e4cc" stroke-width="2" filter="url(#softShadow)"/>
+  <rect x="1720" y="404" width="312" height="48" rx="16" fill="#52c98a"/>
+  <rect x="1720" y="434" width="312" height="18" fill="#52c98a"/>
+  <text x="1876" y="435" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">自动化回归 + /bltest-fix-locator</text>
+  <text x="1740" y="474" font-size="14" fill="#2a5a3a">• 修复后一键全量回归</text>
+  <text x="1740" y="498" font-size="14" fill="#2a5a3a">• AI 识别失败原因并修复</text>
+  <text x="1740" y="522" font-size="14" fill="#2a5a3a">• 每个版本都可低成本回归</text>
+  <text x="1740" y="552" font-size="13" fill="#52c98a" font-weight="bold">↑ 回归时间从天级→分钟级</text>
+  <text x="1740" y="573" font-size="13" fill="#52c98a" font-weight="bold">↑ 覆盖率随版本持续积累</text>
+
+  <!-- ====== COMPARISON y=660 ====== -->
+  <line x1="80" y1="654" x2="2320" y2="654" stroke="#d0ead8" stroke-width="1.5"/>
+  <text x="80" y="644" font-size="15" fill="#a0c8b0" font-weight="bold" letter-spacing="3">引入前 vs 引入后</text>
+
+  <!-- Before -->
+  <rect x="80" y="670" width="1060" height="460" rx="20" fill="rgba(255,255,255,0.6)" stroke="#ddeee6" stroke-width="2"/>
+  <rect x="80" y="670" width="1060" height="54" rx="20" fill="#f4f8f6"/>
+  <rect x="80" y="696" width="1060" height="28" fill="#f4f8f6"/>
+  <text x="110" y="706" font-size="18" font-weight="bold" fill="#555">😓  引入前（纯手工测试）</text>
+  <text x="110" y="752" font-size="16" fill="#333">• 测试要点靠经验手动整理，易遗漏边界场景</text>
+  <text x="110" y="784" font-size="16" fill="#333">• 用例设计耗时长，格式和质量参差不齐</text>
+  <text x="110" y="816" font-size="16" fill="#333">• 执行全靠人工点击，重复操作效率低且易出错</text>
+  <text x="110" y="848" font-size="16" fill="#333">• 每次版本迭代回归测试压力大、耗时长</text>
+  <text x="110" y="880" font-size="16" fill="#333">• 测试结果靠截图记录，难以持续追踪</text>
+  <text x="110" y="912" font-size="16" fill="#333">• 人力需求随业务增长线性扩大</text>
+  <text x="110" y="960" font-size="14" fill="#666">▸ 新增一个页面的完整测试：约 1 ~ 2 天</text>
+  <text x="110" y="990" font-size="14" fill="#666">▸ 版本回归：约 0.5 ~ 1 天 / 人</text>
+  <text x="110" y="1020" font-size="14" fill="#666">▸ 团队规范统一难度高</text>
+
+  <!-- After -->
+  <rect x="1180" y="670" width="1140" height="460" rx="20" fill="rgba(82,201,138,0.07)" stroke="#a8dfc0" stroke-width="2"/>
+  <rect x="1180" y="670" width="1140" height="54" rx="20" fill="#52c98a"/>
+  <rect x="1180" y="696" width="1140" height="28" fill="#52c98a"/>
+  <text x="1210" y="706" font-size="18" font-weight="bold" fill="#fff">🚀  引入后（AI 辅助测试）</text>
+  <text x="1210" y="752" font-size="16" fill="#1e4d2e">• AI 分析页面自动输出功能点清单，覆盖更全</text>
+  <text x="1210" y="784" font-size="16" fill="#1e4d2e">• 用例设计由 AI 生成，规范统一、场景完整</text>
+  <text x="1210" y="816" font-size="16" fill="#1e4d2e">• 自动化执行替代重复点击，测试人员聚焦探索</text>
+  <text x="1210" y="848" font-size="16" fill="#1e4d2e">• 每次迭代一键回归，时间压缩至分钟级</text>
+  <text x="1210" y="880" font-size="16" fill="#1e4d2e">• 失败截图 + 录像 + AI 修复建议，可追溯</text>
+  <text x="1210" y="912" font-size="16" fill="#1e4d2e">• Skill 统一团队规范，低成本规模化复制</text>
+  <text x="1210" y="960" font-size="14" fill="#2a8a50" font-weight="bold">▸ 新增一个页面的完整测试：约 30 分钟</text>
+  <text x="1210" y="990" font-size="14" fill="#2a8a50" font-weight="bold">▸ 版本回归：约 5 ~ 10 分钟（自动执行）</text>
+  <text x="1210" y="1020" font-size="14" fill="#2a8a50" font-weight="bold">▸ Skill 一次部署，团队统一使用</text>
+
+  <!-- Legend -->
+  <rect x="80" y="1155" width="20" height="20" rx="5" fill="url(#aiGrad)"/>
+  <text x="110" y="1170" font-size="14" fill="#4a8a68">AI Toolkit 介入节点</text>
+  <rect x="310" y="1155" width="20" height="20" rx="5" fill="url(#humanGrad)" stroke="#cce8d8" stroke-width="2"/>
+  <text x="340" y="1170" font-size="14" fill="#888">人工执行节点</text>
+
+  <text x="1200" y="1170" text-anchor="middle" font-size="14" fill="#a8c8b0">AI Playwright Toolkit  ·  Powered by Claude Code</text>
+</svg>

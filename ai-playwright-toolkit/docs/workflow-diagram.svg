@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1"/>
+      <stop offset="60%" style="stop-color:#e8f7f0;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#c8eedd;stop-opacity:1"/>
+    </linearGradient>
+
+    <!-- AI node gradient -->
+    <linearGradient id="aiNodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#52c98a;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2da868;stop-opacity:1"/>
+    </linearGradient>
+
+    <!-- Manual node gradient -->
+    <linearGradient id="manualNodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#f0faf5;stop-opacity:1"/>
+    </linearGradient>
+
+    <!-- Header accent -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#52c98a;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#a8e6c8;stop-opacity:0"/>
+    </linearGradient>
+
+    <!-- Arrow marker -->
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52c98a"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#c0d8cc"/>
+    </marker>
+    <marker id="arrowDown" markerWidth="10" markerHeight="10" refX="3" refY="8" orient="auto">
+      <path d="M0,0 L6,0 L3,9 z" fill="#52c98a"/>
+    </marker>
+
+    <!-- Drop shadow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#52c98a" flood-opacity="0.15"/>
+    </filter>
+    <filter id="shadowLight" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- ===== BACKGROUND ===== -->
+  <rect width="1400" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1250" cy="120" r="180" fill="#52c98a" opacity="0.05"/>
+  <circle cx="1320" cy="200" r="100" fill="#2da868" opacity="0.06"/>
+  <circle cx="100" cy="800" r="140" fill="#52c98a" opacity="0.04"/>
+
+  <!-- ===== HEADER ===== -->
+  <rect x="60" y="48" width="6" height="44" rx="3" fill="url(#accentGrad)"/>
+  <rect x="60" y="48" width="6" height="44" rx="3" fill="#52c98a"/>
+  <text x="82" y="72" font-size="28" font-weight="bold" fill="#1a3d2b">手工功能测试流程</text>
+  <text x="82" y="96" font-size="14" fill="#6aaa88">AI Playwright Toolkit 介入节点 · 效率提升路径</text>
+
+  <!-- ===== FLOW LABEL ===== -->
+  <text x="60" y="155" font-size="12" fill="#aac8b8" font-weight="bold" letter-spacing="2">完整测试流程</text>
+  <line x1="60" y1="162" x2="1340" y2="162" stroke="#d0ebe0" stroke-width="1"/>
+
+  <!-- ===== STEP NODES (y=185, height=90) ===== -->
+  <!-- 8 steps: x positions 60, 220, 380... step width 155, gap 10 -->
+  <!-- positions: 60, 222, 384, 546, 708, 870, 1032, 1194 -->
+
+  <!-- Step 1: 需求评审 -->
+  <rect x="60" y="182" width="148" height="88" rx="12" fill="url(#manualNodeGrad)" stroke="#c8e8d8" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="134" y="212" text-anchor="middle" font-size="22">📋</text>
+  <text x="134" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#2a5a3a">需求评审</text>
+  <text x="134" y="256" text-anchor="middle" font-size="10" fill="#88aaa0">理解功能 / 确认范围</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="208" y1="226" x2="222" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 2: 测试计划 -->
+  <rect x="222" y="182" width="148" height="88" rx="12" fill="url(#manualNodeGrad)" stroke="#c8e8d8" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="296" y="212" text-anchor="middle" font-size="22">📝</text>
+  <text x="296" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#2a5a3a">测试计划</text>
+  <text x="296" y="256" text-anchor="middle" font-size="10" fill="#88aaa0">范围 / 资源 / 排期</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="370" y1="226" x2="384" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 3: 用例设计 ★AI -->
+  <rect x="384" y="174" width="148" height="104" rx="12" fill="url(#aiNodeGrad)" stroke="none" filter="url(#shadow)"/>
+  <text x="458" y="204" text-anchor="middle" font-size="22">✍️</text>
+  <text x="458" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">用例设计</text>
+  <text x="458" y="248" text-anchor="middle" font-size="10" fill="#cff0e0">场景 / 步骤 / 预期结果</text>
+  <rect x="410" y="258" width="96" height="14" rx="7" fill="rgba(255,255,255,0.25)"/>
+  <text x="458" y="269" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="bold">AI 参与</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="532" y1="226" x2="546" y2="226" stroke="#52c98a" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+  <!-- Step 4: 环境准备 ★AI -->
+  <rect x="546" y="174" width="148" height="104" rx="12" fill="url(#aiNodeGrad)" stroke="none" filter="url(#shadow)"/>
+  <text x="620" y="204" text-anchor="middle" font-size="22">🔧</text>
+  <text x="620" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">环境准备</text>
+  <text x="620" y="248" text-anchor="middle" font-size="10" fill="#cff0e0">搭建 / 配置 / 数据</text>
+  <rect x="572" y="258" width="96" height="14" rx="7" fill="rgba(255,255,255,0.25)"/>
+  <text x="620" y="269" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="bold">AI 参与</text>
+
+  <!-- Arrow 4→5 -->
+  <line x1="694" y1="226" x2="708" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 5: 测试执行 ★AI -->
+  <rect x="708" y="174" width="148" height="104" rx="12" fill="url(#aiNodeGrad)" stroke="none" filter="url(#shadow)"/>
+  <text x="782" y="204" text-anchor="middle" font-size="22">▶️</text>
+  <text x="782" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">测试执行</text>
+  <text x="782" y="248" text-anchor="middle" font-size="10" fill="#cff0e0">执行用例 / 记录结果</text>
+  <rect x="734" y="258" width="96" height="14" rx="7" fill="rgba(255,255,255,0.25)"/>
+  <text x="782" y="269" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="bold">AI 参与</text>
+
+  <!-- Arrow 5→6 -->
+  <line x1="856" y1="226" x2="870" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 6: 缺陷管理 -->
+  <rect x="870" y="182" width="148" height="88" rx="12" fill="url(#manualNodeGrad)" stroke="#c8e8d8" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="944" y="212" text-anchor="middle" font-size="22">🐛</text>
+  <text x="944" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#2a5a3a">缺陷管理</text>
+  <text x="944" y="256" text-anchor="middle" font-size="10" fill="#88aaa0">记录 / 跟踪 / 验证</text>
+
+  <!-- Arrow 6→7 -->
+  <line x1="1018" y1="226" x2="1032" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 7: 回归验证 ★AI -->
+  <rect x="1032" y="174" width="148" height="104" rx="12" fill="url(#aiNodeGrad)" stroke="none" filter="url(#shadow)"/>
+  <text x="1106" y="204" text-anchor="middle" font-size="22">🔄</text>
+  <text x="1106" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">回归验证</text>
+  <text x="1106" y="248" text-anchor="middle" font-size="10" fill="#cff0e0">修复后重新验证</text>
+  <rect x="1058" y="258" width="96" height="14" rx="7" fill="rgba(255,255,255,0.25)"/>
+  <text x="1106" y="269" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="bold">AI 参与</text>
+
+  <!-- Arrow 7→8 -->
+  <line x1="1180" y1="226" x2="1194" y2="226" stroke="#c0d8cc" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+  <!-- Step 8: 测试报告 -->
+  <rect x="1194" y="182" width="148" height="88" rx="12" fill="url(#manualNodeGrad)" stroke="#c8e8d8" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="1268" y="212" text-anchor="middle" font-size="22">📊</text>
+  <text x="1268" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#2a5a3a">测试报告</text>
+  <text x="1268" y="256" text-anchor="middle" font-size="10" fill="#88aaa0">质量评估 / 上线决策</text>
+
+  <!-- ===== AI TOOLKIT CARDS ===== -->
+  <text x="60" y="330" font-size="12" fill="#aac8b8" font-weight="bold" letter-spacing="2">AI Toolkit 介入详情</text>
+  <line x1="60" y1="337" x2="1340" y2="337" stroke="#d0ebe0" stroke-width="1"/>
+
+  <!-- Connector lines down -->
+  <line x1="458" y1="278" x2="458" y2="360" stroke="#52c98a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrowDown)"/>
+  <line x1="620" y1="278" x2="620" y2="360" stroke="#52c98a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrowDown)"/>
+  <line x1="782" y1="278" x2="782" y2="360" stroke="#52c98a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrowDown)"/>
+  <line x1="1106" y1="278" x2="1106" y2="360" stroke="#52c98a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrowDown)"/>
+
+  <!-- AI Card 1: 用例设计 -->
+  <rect x="330" y="360" width="255" height="150" rx="14" fill="#ffffff" stroke="#b8e8cc" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <rect x="330" y="360" width="255" height="36" rx="14" fill="#52c98a"/>
+  <rect x="330" y="378" width="255" height="18" fill="#52c98a"/>
+  <text x="457" y="383" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">/bltest-analyze-page</text>
+  <text x="345" y="415" font-size="11" fill="#2a5a3a">• 分析页面元素 → 生成定位器报告</text>
+  <text x="345" y="435" font-size="11" fill="#2a5a3a">• 自动梳理测试场景清单</text>
+  <text x="345" y="455" font-size="11" fill="#2a5a3a">• 支持鉴权页面 / 组件库</text>
+  <text x="345" y="478" font-size="10" fill="#52c98a" font-weight="bold">↑ 节省 80% 用例设计时间</text>
+  <text x="345" y="495" font-size="10" fill="#52c98a" font-weight="bold">↑ 场景覆盖无遗漏</text>
+
+  <!-- AI Card 2: 环境准备 -->
+  <rect x="492" y="360" width="255" height="150" rx="14" fill="#ffffff" stroke="#b8e8cc" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <rect x="492" y="360" width="255" height="36" rx="14" fill="#52c98a"/>
+  <rect x="492" y="378" width="255" height="18" fill="#52c98a"/>
+  <text x="619" y="383" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">init-e2e.ps1</text>
+  <text x="507" y="415" font-size="11" fill="#2a5a3a">• 一键初始化自动化测试项目</text>
+  <text x="507" y="435" font-size="11" fill="#2a5a3a">• 自动安装依赖 / 配置浏览器</text>
+  <text x="507" y="455" font-size="11" fill="#2a5a3a">• 部署 Skill / 启动 Claude Code</text>
+  <text x="507" y="478" font-size="10" fill="#52c98a" font-weight="bold">↑ 5分钟完成环境搭建</text>
+  <text x="507" y="495" font-size="10" fill="#52c98a" font-weight="bold">↑ 新人零门槛启动</text>
+
+  <!-- AI Card 3: 测试执行 -->
+  <rect x="654" y="360" width="255" height="150" rx="14" fill="#ffffff" stroke="#b8e8cc" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <rect x="654" y="360" width="255" height="36" rx="14" fill="#52c98a"/>
+  <rect x="654" y="378" width="255" height="18" fill="#52c98a"/>
+  <text x="781" y="383" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">/bltest-gen-tests</text>
+  <text x="669" y="415" font-size="11" fill="#2a5a3a">• 生成 Page Object + 测试脚本</text>
+  <text x="669" y="435" font-size="11" fill="#2a5a3a">• 自动替代重复性手工点击</text>
+  <text x="669" y="455" font-size="11" fill="#2a5a3a">• 失败自动截图 / 录像留证</text>
+  <text x="669" y="478" font-size="10" fill="#52c98a" font-weight="bold">↑ 执行效率提升 10x</text>
+  <text x="669" y="495" font-size="10" fill="#52c98a" font-weight="bold">↑ 结果客观、可追溯</text>
+
+  <!-- AI Card 4: 回归验证 -->
+  <rect x="978" y="360" width="255" height="150" rx="14" fill="#ffffff" stroke="#b8e8cc" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <rect x="978" y="360" width="255" height="36" rx="14" fill="#52c98a"/>
+  <rect x="978" y="378" width="255" height="18" fill="#52c98a"/>
+  <text x="1105" y="383" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">/bltest-fix-locator + 重新执行</text>
+  <text x="993" y="415" font-size="11" fill="#2a5a3a">• 自动化回归替代手工重测</text>
+  <text x="993" y="435" font-size="11" fill="#2a5a3a">• 定位失败原因并修复</text>
+  <text x="993" y="455" font-size="11" fill="#2a5a3a">• 每次迭代全量回归无压力</text>
+  <text x="993" y="478" font-size="10" fill="#52c98a" font-weight="bold">↑ 回归时间从天级→分钟级</text>
+  <text x="993" y="495" font-size="10" fill="#52c98a" font-weight="bold">↑ 覆盖率大幅提升</text>
+
+  <!-- ===== SUMMARY BAR ===== -->
+  <rect x="60" y="560" width="1280" height="2" rx="1" fill="url(#accentGrad)"/>
+
+  <!-- Pain points vs benefits -->
+  <text x="60" y="590" font-size="12" fill="#aac8b8" font-weight="bold" letter-spacing="2">传统手工 vs AI 辅助</text>
+
+  <!-- Before -->
+  <rect x="60" y="608" width="600" height="240" rx="16" fill="rgba(255,255,255,0.6)" stroke="#e0ede8" stroke-width="1.5"/>
+  <rect x="60" y="608" width="600" height="42" rx="16" fill="#f0f5f2"/>
+  <rect x="60" y="632" width="600" height="18" fill="#f0f5f2"/>
+  <text x="82" y="635" font-size="13" font-weight="bold" fill="#888">❌  传统手工测试痛点</text>
+
+  <text x="82" y="672" font-size="12" fill="#666">• 用例设计依赖个人经验，场景易遗漏</text>
+  <text x="82" y="696" font-size="12" fill="#666">• 回归测试耗时长，版本越多压力越大</text>
+  <text x="82" y="720" font-size="12" fill="#666">• 重复性点击操作效率低，容易疲劳出错</text>
+  <text x="82" y="744" font-size="12" fill="#666">• 环境搭建繁琐，新人上手门槛高</text>
+  <text x="82" y="768" font-size="12" fill="#666">• 测试结果靠截图记录，难以追溯</text>
+  <text x="82" y="792" font-size="12" fill="#666">• 人力成本随业务规模线性增长</text>
+
+  <!-- After -->
+  <rect x="700" y="608" width="640" height="240" rx="16" fill="rgba(82,201,138,0.08)" stroke="#a8e0c0" stroke-width="1.5"/>
+  <rect x="700" y="608" width="640" height="42" rx="16" fill="#52c98a"/>
+  <rect x="700" y="632" width="640" height="18" fill="#52c98a"/>
+  <text x="722" y="635" font-size="13" font-weight="bold" fill="#ffffff">✅  AI Playwright Toolkit 带来的改变</text>
+
+  <text x="722" y="672" font-size="12" fill="#2a5a3a">• AI 分析页面自动输出用例场景，覆盖更全面</text>
+  <text x="722" y="696" font-size="12" fill="#2a5a3a">• 自动化回归一键执行，从天级压缩到分钟级</text>
+  <text x="722" y="720" font-size="12" fill="#2a5a3a">• 脚本替代重复操作，测试人员聚焦探索性测试</text>
+  <text x="722" y="744" font-size="12" fill="#2a5a3a">• 初始化脚本一键完成，5分钟启动新项目</text>
+  <text x="722" y="768" font-size="12" fill="#2a5a3a">• 失败自动截图录像，结果客观可追溯</text>
+  <text x="722" y="792" font-size="12" fill="#2a5a3a">• Skill 统一团队规范，低成本规模化推广</text>
+
+  <!-- Footer -->
+  <text x="700" y="878" text-anchor="middle" font-size="11" fill="#b0ccbc">AI Playwright Toolkit  ·  Powered by Claude Code</text>
+
+</svg>

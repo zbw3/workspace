@@ -1,0 +1,23 @@
+{
+  "name": "project-a-e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "get-cookie": "ts-node jicai_api/get-cookie.ts",
+    "example:use-cookie": "ts-node jicai_api/use-cookie.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
